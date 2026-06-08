@@ -1,0 +1,1 @@
+# PO2.24_project_Bagytzhan_Adilzhan
